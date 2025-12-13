@@ -1,0 +1,13 @@
+{
+  "name": "rolldown-beta54-bug-repro",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "pnpm run build && node dist/index.mjs",
+    "build": "rolldown -c rolldown.config.ts"
+  },
+  "packageManager": "pnpm@10.25.0",
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "rolldown": "1.0.0-beta.54"
+  }
+}
